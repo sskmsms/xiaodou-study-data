@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "appName": "小豆工具集",
+  "version": "0.1.0",
+  "updatedAt": "2026-12-31",
+  "modules": {
+    "dailyTasks": {
+      "enabled": true,
+      "path": "tasks/daily.json",
+      "description": "每日专升本学习任务；由定时任务或本地同步更新"
+    },
+    "words": {
+      "enabled": true,
+      "path": "words/index.json",
+      "description": "单词与短语索引；完整词库可随 App 包内置"
+    },
+    "formulaPractice": {
+      "enabled": true,
+      "path": "formula/index.json",
+      "description": "高数公式练习配置"
+    }
+  },
+  "personalData": {
+    "dietLedger": "local-only",
+    "note": "饮食、体重、蛋白质等个人台账不写入公开仓库，仅保存在设备本地或通过用户主动导入导出同步。"
+  }
+}
