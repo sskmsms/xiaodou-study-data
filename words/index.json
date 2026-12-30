@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31",
+  "counts": {
+    "words": 781,
+    "phrases": 391
+  },
+  "source": "专升本英语单词卡片小程序",
+  "fullDataPath": "words/full.json",
+  "note": "当前完整词库随 App/HTML 内置；云端索引用于版本检查和后续增量更新。"
+}
