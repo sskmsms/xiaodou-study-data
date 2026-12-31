@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高数积分笔记总览（2026-12-28）</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1f2937;--sub:#5b6472;--line:#e5e7eb;--accent:#2563a8;--soft:#eef4fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+main{max-width:820px;margin:0 auto;padding:22px 16px 48px}
+h1{font-size:23px;margin:8px 0 12px;line-height:1.35}
+h2{font-size:19px;margin:30px 0 12px;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+h3{font-size:16px;margin:20px 0 8px}
+p,li{font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 2px 10px rgba(31,41,55,.06)}
+.note{background:var(--soft);border:1px solid #d8e8f7;border-radius:12px;padding:12px 14px;color:var(--sub);font-size:14px}
+.math{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0;overflow-x:auto;font-family:"Times New Roman","STSong",serif;font-size:16px;line-height:2}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 5px;min-width:38px}
+.frac .top{border-bottom:1px solid currentColor;padding:0 7px}
+.frac .bottom{padding:0 7px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+th{background:#f3f6fa}
+.sub{font-size:.72em;vertical-align:sub}
+.sup{font-size:.72em;vertical-align:super}
+.todo{color:#8a5a00;background:#fff7e6;border-color:#f5d8a8}
+code{background:#f1f5f9;border-radius:6px;padding:1px 4px}
+.link-card{display:block;margin:10px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#f8fafc;color:var(--accent);text-decoration:none}
+.link-card b{display:block;font-size:16px;margin-bottom:4px}
+.link-card span{font-size:14px;color:var(--sub)}
+</style>
+</head>
+<body>
+<main>
+<h1>高数积分笔记总览（2026-12-28）</h1>
+<div class="note">汇总 12/24 不定积分、12/25 定积分、12/28 变限积分三份课堂笔记；原始讲义见 <code>课堂笔记/原始文件/</code>。</div>
+
+<section class="card">
+<h2>一、笔记清单</h2>
+<a class="link-card" href="高数不定积分笔记_2026-12-24_手机版.html">
+<b>12/24｜不定积分</b>
+<span>凑微分、分部积分、三角积分与三角换元、有理函数与根号换元</span>
+</a>
+<a class="link-card" href="高数定积分笔记_2026-12-25_手机版.html">
+<b>12/25｜定积分</b>
+<span>定义与几何意义、数列求和化积分、性质、牛顿–莱布尼茨公式、换元与分部积分、奇偶函数、绝对值积分</span>
+</a>
+<a class="link-card" href="高数变限积分笔记_2026-12-28_手机版.html">
+<b>12/28｜变限积分</b>
+<span>三类变限形式、上下限函数求导、含 p(x) / f(x+t) / f(xt) 的变形、变限积分极限、分段函数变限积分</span>
+</a>
+</section>
+
+<section class="card">
+<h2>二、知识主线</h2>
+
+<h3>1. 不定积分：求全体原函数</h3>
+<p>若 F′(x) = f(x)，则 ∫ f(x) dx = F(x) + C。</p>
+<ul>
+<li>核心方法：凑微分、分部积分、三角换元、有理函数拆分、根号换元。</li>
+<li>结果必须保留常数 C；换元后要代回原变量 x。</li>
+</ul>
+
+<h3>2. 定积分：区间上的数值</h3>
+<ul>
+<li>定义：分割、近似、求和、取极限。</li>
+<li>几何意义：面积的代数和，上方面积减下方面积。</li>
+<li>牛顿–莱布尼茨公式：</li>
+</ul>
+<div class="math">
+∫<span class="sub">a</span><span class="sup">b</span> f(x) dx = F(b) − F(a)
+</div>
+<ul>
+<li>换元必须换上下限；新变量原函数求出后不必代回 x。</li>
+<li>对称区间套用“偶倍奇零”；绝对值积分先找变号点再分段。</li>
+</ul>
+
+<h3>3. 变限积分：对含 x 的积分求导</h3>
+<p>标准公式：</p>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(t) dt =
+f(g(x)) g′(x) − f(φ(x)) φ′(x)
+</div>
+<p>常见变形：</p>
+<ul>
+<li>外含 p(x)：先提出积分号，再用乘积法则。</li>
+<li>f(x+t)：令 u = x+t，上下限变为 x+φ(x)、x+g(x)。</li>
+<li>f(xt)：令 u = xt，提出 1/x，上下限变为 xφ(x)、xg(x)。</li>
+<li>变限积分极限：先判断 0/0 或 ∞/∞，能等价替换先替换，再用洛必达法则。</li>
+<li>分段函数：跨分界点时拆成“前段到分界点 + 后段从分界点开始”。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>三、跨模块易错点</h2>
+<ol>
+<li>积分变量 t 算完后消失；对 x 求导结果只能含 x。</li>
+<li>下限求导带负号，上限链式因子 g′(x) 不能漏。</li>
+<li>换元必换限，定积分和变限积分都适用。</li>
+<li>上下限都不含 x 时，常数积分导数为 0。</li>
+<li>奇偶性只在对称区间成立；非奇非偶不能直接写 0。</li>
+<li>定积分结果是数值，不再保留 x；不定积分结果必须带 C。</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>四、待补例题汇总</h2>
+
+<h3>不定积分（12/24）</h3>
+<ol>
+<li>∫ x ln²x dx</li>
+<li>∫ ln²x dx</li>
+<li>∫ (arcsin x)² dx</li>
+<li>∫ sin√x dx</li>
+<li>∫ cos(ln x) dx</li>
+<li>∫ 1 / (3 sin²x + 2 cos²x) dx</li>
+<li>∫ 1 / (sin x + cos x)² dx</li>
+</ol>
+
+<h3>定积分（12/25）</h3>
+<ol>
+<li>∫<span class="sub">−2</span><span class="sup">1</span> x|x+1| dx：已拆分区间，结果待补。</li>
+<li>∫<span class="sub">0</span><span class="sup">π</span> √(1+cos 2x) dx：结果待补。</li>
+<li>∫<span class="sub">−1</span><span class="sup">1</span> x² sin(x+1) dx：非奇非偶，需分部积分。</li>
+</ol>
+
+<h3>变限积分（12/28）</h3>
+<ol>
+<li>lim<span class="sub">x→0</span>
+<span class="frac"><span class="top">∫<span class="sub">0</span><span class="sup">x</span> ln(1+t³) dt</span><span class="bottom">x²(√(1+x²) − 1)</span></span></li>
+<li>f(x) = 2x（x&lt;0）；f(x) = x³ / √(1+x²)（x≥0），求 ∫<span class="sub">−2</span><span class="sup">1</span> f(x) dx。</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>五、复习顺序建议</h2>
+<ol>
+<li>默写不定积分基本公式和常见凑微分；</li>
+<li>练定积分换元、分部积分、奇偶与绝对值处理；</li>
+<li>掌握变限积分标准求导公式；</li>
+<li>再处理含参数函数、复合被积函数、分段积分和极限综合题。</li>
+</ol>
+</section>
+</main>
+</body>
+</html>
