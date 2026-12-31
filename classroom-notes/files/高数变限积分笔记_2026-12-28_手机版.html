@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高数变限积分笔记（2026-12-28）</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1f2937;--sub:#5b6472;--line:#e5e7eb;--accent:#2563a8;--soft:#eef4fb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+main{max-width:820px;margin:0 auto;padding:22px 16px 48px}
+h1{font-size:23px;margin:8px 0 12px;line-height:1.35}
+h2{font-size:19px;margin:30px 0 12px;color:var(--accent);border-left:4px solid var(--accent);padding-left:10px}
+h3{font-size:16px;margin:20px 0 8px}
+p,li{font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 2px 10px rgba(31,41,55,.06)}
+.note{background:var(--soft);border:1px solid #d8e8f7;border-radius:12px;padding:12px 14px;color:var(--sub);font-size:14px}
+.math{background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0;overflow-x:auto;font-family:"Times New Roman","STSong",serif;font-size:16px;line-height:2}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 5px;min-width:38px}
+.frac .top{border-bottom:1px solid currentColor;padding:0 7px}
+.frac .bottom{padding:0 7px}
+.sub{font-size:.72em;vertical-align:sub}
+.sup{font-size:.72em;vertical-align:super}
+.todo{color:#8a5a00;background:#fff7e6;border-color:#f5d8a8}
+code{background:#f1f5f9;border-radius:6px;padding:1px 4px}
+</style>
+</head>
+<body>
+<main>
+<h1>高数变限积分课堂笔记（2026-12-28）</h1>
+<div class="note">原始文件：<code>课堂笔记/原始文件/2026-12-28/变限积分.pdf</code>。未写完的题目列入“待补例题”，不强行补全结果。</div>
+
+<section class="card">
+<h2>一、前置积分结论</h2>
+
+<h3>1. 点火公式（华里士公式）</h3>
+<p>当 n 为正整数时：</p>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">π/2</span> sin<span class="sup">n</span>x dx = ∫<span class="sub">0</span><span class="sup">π/2</span> cos<span class="sup">n</span>x dx
+</div>
+<p>n 为正奇数：</p>
+<div class="math">
+<span class="frac"><span class="top">n−1</span><span class="bottom">n</span></span>
+·
+<span class="frac"><span class="top">n−3</span><span class="bottom">n−2</span></span>
+· … ·
+<span class="frac"><span class="top">2</span><span class="bottom">3</span></span>
+· 1
+</div>
+<p>n 为正偶数：</p>
+<div class="math">
+<span class="frac"><span class="top">n−1</span><span class="bottom">n</span></span>
+·
+<span class="frac"><span class="top">n−3</span><span class="bottom">n−2</span></span>
+· … ·
+<span class="frac"><span class="top">3</span><span class="bottom">4</span></span>
+·
+<span class="frac"><span class="top">1</span><span class="bottom">2</span></span>
+·
+<span class="frac"><span class="top">π</span><span class="bottom">2</span></span>
+</div>
+
+<p>例题：</p>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">π/2</span> sin<span class="sup">4</span>x dx =
+<span class="frac"><span class="top">3</span><span class="bottom">4</span></span>
+·
+<span class="frac"><span class="top">1</span><span class="bottom">2</span></span>
+·
+<span class="frac"><span class="top">π</span><span class="bottom">2</span></span>
+=
+<span class="frac"><span class="top">3π</span><span class="bottom">16</span></span>
+</div>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">π/2</span> sin<span class="sup">2</span>x dx =
+<span class="frac"><span class="top">1</span><span class="bottom">2</span></span>
+·
+<span class="frac"><span class="top">π</span><span class="bottom">2</span></span>
+=
+<span class="frac"><span class="top">π</span><span class="bottom">4</span></span>
+</div>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">π/2</span> sin<span class="sup">3</span>x dx =
+<span class="frac"><span class="top">2</span><span class="bottom">3</span></span>
+· 1 =
+<span class="frac"><span class="top">2</span><span class="bottom">3</span></span>
+</div>
+
+<h3>2. 周期函数积分</h3>
+<p>设 f(x) 以 T 为周期：</p>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">nT</span> f(x) dx = n ∫<span class="sub">0</span><span class="sup">T</span> f(x) dx
+</div>
+<div class="math">
+∫<span class="sub">a</span><span class="sup">a+T</span> f(x) dx = ∫<span class="sub">0</span><span class="sup">T</span> f(x) dx
+</div>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">5π</span> |sin x| dx = 5 ∫<span class="sub">0</span><span class="sup">π</span> sin x dx = 5 × 2 = 10
+</div>
+</section>
+
+<section class="card">
+<h2>二、变限积分的基本形式</h2>
+
+<h3>1. 三类变限积分</h3>
+<div class="math">
+① ∫<span class="sub">a</span><span class="sup">φ(x)</span> f(t) dt<br>
+② ∫<span class="sub">φ(x)</span><span class="sup">b</span> f(t) dt<br>
+③ ∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(t) dt
+</div>
+<p>积分时 t 是积分变量；对 x 求导后，t 被消去。</p>
+
+<h3>2. 上下限均为函数时的求导公式</h3>
+<p>设 F(x) = ∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(t) dt，则：</p>
+<div class="math">
+F′(x) = f(g(x)) · g′(x) − f(φ(x)) · φ′(x)
+</div>
+
+<h3>3. 两类简化形式</h3>
+<p>上限为函数、下限为常数：</p>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">a</span><span class="sup">g(x)</span> f(t) dt = f(g(x)) · g′(x)
+</div>
+<p>下限为函数、上限为常数：</p>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">φ(x)</span><span class="sup">b</span> f(t) dt = − f(φ(x)) · φ′(x)
+</div>
+
+<h3>4. 上下限均为常数</h3>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">a</span><span class="sup">b</span> f(t) dt = 0
+</div>
+<p>上下限都不含 x，积分结果是常数。</p>
+</section>
+
+<section class="card">
+<h2>三、变限积分中的常见变形</h2>
+
+<h3>1. 被积函数外含有 x 的因子</h3>
+<p>先把 p(x) 提到积分号外，再用乘积法则：</p>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+[ p(x) ∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(t) dt ]<br><br>
+= p′(x) ∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(t) dt<br>
+&nbsp;&nbsp;&nbsp;&nbsp;+ p(x) [ f(g(x)) g′(x) − f(φ(x)) φ′(x) ]
+</div>
+
+<h3>2. 被积函数为 f(x+t)</h3>
+<p>令 u = x + t，则 du = dt：</p>
+<div class="math">
+∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(x+t) dt =
+∫<span class="sub">x+φ(x)</span><span class="sup">x+g(x)</span> f(u) du
+</div>
+
+<h3>3. 被积函数为 f(xt)</h3>
+<p>令 u = xt，则 du = x dt，dt = <span class="frac"><span class="top">1</span><span class="bottom">x</span></span> du：</p>
+<div class="math">
+∫<span class="sub">φ(x)</span><span class="sup">g(x)</span> f(xt) dt =
+<span class="frac"><span class="top">1</span><span class="bottom">x</span></span>
+∫<span class="sub">xφ(x)</span><span class="sup">xg(x)</span> f(u) du
+</div>
+<p>注意：<span class="frac"><span class="top">1</span><span class="bottom">x</span></span> 仍含变量 x，后续求导不能漏掉。</p>
+
+<h3>4. 积分变量与求导变量要区分</h3>
+<div class="math">
+∫<span class="sub">0</span><span class="sup">1</span> sin t dx = sin t · ∫<span class="sub">0</span><span class="sup">1</span> dx = sin t
+</div>
+</section>
+
+<section class="card">
+<h2>四、有变限积分的极限计算</h2>
+<p>常见 0/0 型或 ∞/∞ 型，可使用洛必达法则：</p>
+<div class="math">
+lim <span class="frac"><span class="top">F(x)</span><span class="bottom">G(x)</span></span>
+= lim
+<span class="frac"><span class="top">F′(x)</span><span class="bottom">G′(x)</span></span>
+</div>
+<ol>
+<li>先判断是否为 0/0 或 ∞/∞；</li>
+<li>能先做等价无穷小替换的，先替换非积分部分；</li>
+<li>再使用洛必达法则；</li>
+<li>求导后再次判断极限类型，必要时重复使用。</li>
+</ol>
+<div class="note todo">
+讲义例题：<br>
+lim<span class="sub">x→0</span>
+<span class="frac"><span class="top">∫<span class="sub">0</span><span class="sup">x</span> ln(1+t³) dt</span><span class="bottom">x²(√(1+x²) − 1)</span></span><br><br>
+可用 √(1+x²) − 1 ～ <span class="frac"><span class="top">x²</span><span class="bottom">2</span></span>，完整结果待补。
+</div>
+</section>
+
+<section class="card">
+<h2>五、分段函数的变限积分</h2>
+<p>设</p>
+<div class="math">
+F(x) = f(x)，当 a ≤ x ≤ b；<br>
+F(x) = g(x)，当 b &lt; x ≤ c。
+</div>
+<p>当 a ≤ x ≤ b：</p>
+<div class="math">
+∫<span class="sub">a</span><span class="sup">x</span> F(t) dt = ∫<span class="sub">a</span><span class="sup">x</span> f(t) dt
+</div>
+<p>当 b &lt; x ≤ c，积分跨过分界点 b：</p>
+<div class="math">
+∫<span class="sub">a</span><span class="sup">x</span> F(t) dt =
+∫<span class="sub">a</span><span class="sup">b</span> f(t) dt + ∫<span class="sub">b</span><span class="sup">x</span> g(t) dt
+</div>
+<p>复合分段函数如 f(x−2)，先换元：</p>
+<div class="math">
+∫<span class="sub">1</span><span class="sup">3</span> f(x−2) dx，令 t = x−2，等于 ∫<span class="sub">−1</span><span class="sup">1</span> f(t) dt
+</div>
+</section>
+
+<section class="card">
+<h2>六、课堂典型例题</h2>
+
+<h3>例 1：常数积分的导数</h3>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">2</span><span class="sup">3</span> sin 2x dx = 0
+</div>
+
+<h3>例 2：单上限变限积分</h3>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">1/2</span><span class="sup">x</span> cos t² dt = cos x²
+</div>
+
+<h3>例 3：上限为 3x</h3>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">0</span><span class="sup">3x</span>
+<span class="frac"><span class="top">t sin t²</span><span class="bottom">1 + eᵗ</span></span>
+dt<br><br>
+=
+<span class="frac"><span class="top">3x · sin(3x)²</span><span class="bottom">1 + e³ˣ</span></span>
+· 3
+</div>
+
+<h3>例 4：被积函数为 f(x+y)</h3>
+<div class="math">
+<span class="frac"><span class="top">d</span><span class="bottom">dx</span></span>
+∫<span class="sub">a</span><span class="sup">b</span> f(x+y) dy = f(x+b) − f(x+a)
+</div>
+
+<h3>例 5：复合分段函数</h3>
+<div class="math">
+∫<span class="sub">1</span><span class="sup">3</span> f(x−2) dx = ∫<span class="sub">−1</span><span class="sup">1</span> f(t) dt<br>
+= ∫<span class="sub">−1</span><span class="sup">0</span> (t² + 1) dt + ∫<span class="sub">0</span><span class="sup">1</span> e⁻ᵗ dt
+</div>
+
+<h3>例 6：分段函数变限积分表达式</h3>
+<div class="math">
+p(x) = sin x，当 0 ≤ x &lt; π/2；<br><br>
+p(x) = 1 +
+<span class="frac"><span class="top">x²</span><span class="bottom">2</span></span>
+−
+<span class="frac"><span class="top">π²</span><span class="bottom">8</span></span>
+，当 π/2 ≤ x &lt; π。
+</div>
+</section>
+
+<section class="card">
+<h2>七、易错点总结</h2>
+<ol>
+<li>下限求导要带负号。</li>
+<li>上限链式因子 g′(x) 不能漏。</li>
+<li>积分变量 t 不能留在最终结果里。</li>
+<li>p(x) 与 t 无关，可提出积分外；求导时也要参与乘积法则。</li>
+<li>f(x+t)、f(xt) 需要先换元，上下限同步改变。</li>
+<li>跨过分界点时，前一段到 b，后一段从 b 开始。</li>
+<li>上下限都不含 x 时，常数积分导数为 0。</li>
+</ol>
+</section>
+
+<section class="card">
+<h2>八、待补例题</h2>
+<ol>
+<li>lim<span class="sub">x→0</span>
+<span class="frac"><span class="top">∫<span class="sub">0</span><span class="sup">x</span> ln(1+t³) dt</span><span class="bottom">x²(√(1+x²) − 1)</span></span></li>
+<li>f(x) = 2x（x &lt; 0）；f(x) =
+<span class="frac"><span class="top">x³</span><span class="bottom">√(1+x²)</span></span>
+（x ≥ 0），求 ∫<span class="sub">−2</span><span class="sup">1</span> f(x) dx。</li>
+</ol>
+</section>
+</main>
+</body>
+</html>
