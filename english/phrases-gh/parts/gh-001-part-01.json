@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "module": "phraseCards",
+  "letterRange": "G-H",
+  "part": 1,
+  "partCount": 16,
+  "sourceFile": "G、H字母开头（短语）.docx",
+  "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+  "generatedAt": "2026-12-31T06:23:23.569Z",
+  "count": 7,
+  "phrases": [
+    {
+      "no": 392,
+      "id": "phr-gh-7e4aca84d1f2",
+      "sourceType": "phrase",
+      "phrase": "get across",
+      "meanings": ["使被理解；讲清楚"],
+      "examples": [{"en": "He got his idea across to us.", "zh": "他把自己的想法讲清楚给我们了。"}],
+      "text": "get across使被理解；讲清楚　　例：He got his idea across to us.　译：他把自己的想法讲清楚给我们了。",
+      "letterRange": "G", "headLetter": "G", "segment": "G-H", "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    },
+    {
+      "no": 408,
+      "id": "phr-gh-306a54b552a9",
+      "sourceType": "phrase",
+      "phrase": "give out",
+      "meanings": ["分发", "用完；耗尽"],
+      "examples": [{"en": "They gave out the papers.", "zh": "他们分发了试卷。"}, {"en": "Our money gave out.", "zh": "我们的钱用完了。"}],
+      "text": "give out① 分发② 用完；耗尽　　例：They gave out the papers.　译：他们分发了试卷。　　例：Our money gave out.　译：我们的钱用完了。",
+      "letterRange": "G", "headLetter": "G", "segment": "G-H", "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    },
+    {
+      "no": 424,
+      "id": "phr-gh-d4d6a5db3544",
+      "sourceType": "phrase",
+      "phrase": "glance at",
+      "meanings": ["瞥一眼"],
+      "examples": [{"en": "He glanced at his watch.", "zh": "他瞥了一眼手表。"}],
+      "text": "glance at瞥一眼　　例：He glanced at his watch.　译：他瞥了一眼手表。",
+      "letterRange": "G", "headLetter": "G", "segment": "G-H", "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    },
+    {
+      "no": 440,
+      "id": "phr-gh-3309e98e4fb3",
+      "sourceType": "phrase",
+      "phrase": "hear of",
+      "meanings": ["听说"],
+      "examples": [{"en": "I have never heard of it.", "zh": "我从没听说过这件事。"}],
+      "text": "hear of听说　　例：I have never heard of it.　译：我从没听说过这件事。",
+      "letterRange": "H", "headLetter": "H", "segment": "G-H", "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    },
+    {
+      "no": 456,
+      "id": "phr-gh-b2ba5fb66070",
+      "sourceType": "phrase",
+      "phrase": "a growing number of",
+      "meanings": ["越来越多的"],
+      "examples": [{"en": "A growing number of people work at home.", "zh": "越来越多的人在家工作。"}],
+      "text": "a growing number of越来越多的　　例：A growing number of people work at home.　译：越来越多的人在家工作。",
+      "letterRange": "G", "headLetter": "G", "segment": "G-H", "section": "名词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    },
+    {
+      "no": 472,
+      "id": "phr-gh-f8de7af35872",
+      "sourceType": "phrase",
+      "phrase": "be glad to do",
+      "meanings": ["乐意做"],
+      "examples": [{"en": "I am glad to help you.", "zh": "我乐意帮你。"}],
+      "text": "be glad to do乐意做　　例：I am glad to help you.　译：我乐意帮你。",
+      "letterRange": "G", "headLetter": "G", "segment": "G-H", "section": "四、形容词与分词搭配",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    },
+    {
+      "no": 488,
+      "id": "phr-gh-d188b0a79dc7",
+      "sourceType": "phrase",
+      "phrase": "heart and soul",
+      "meanings": ["全心全意"],
+      "examples": [{"en": "He served the people heart and soul.", "zh": "他全心全意为人民服务。"}],
+      "text": "heart and soul全心全意　　例：He served the people heart and soul.　译：他全心全意为人民服务。",
+      "letterRange": "H", "headLetter": "H", "segment": "G-H", "section": "副词、介词等g、 h开头",
+      "sourceFile": "G、H字母开头（短语）.docx", "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z", "kind": "phrase", "_imported": true
+    }
+  ]
+}
