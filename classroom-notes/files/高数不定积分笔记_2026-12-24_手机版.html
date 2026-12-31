@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高数不定积分课堂笔记｜2026-12-24</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#172033;--sub:#5b6475;--line:#e4e8f0;--brand:#3568ff;--brand2:#eef3ff;--warn:#fff4e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif;line-height:1.75}
+header{padding:24px 16px 14px;background:linear-gradient(135deg,#3568ff,#7aa2ff);color:#fff}
+header h1{margin:0 0 8px;font-size:21px}
+header p{margin:0;opacity:.92;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:12px 14px 36px}
+section{margin:18px 0}
+h2{font-size:19px;margin:14px 0 10px;padding-left:10px;border-left:4px solid var(--brand)}
+h3{font-size:16px;margin:12px 0 8px;color:var(--brand)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 2px 10px rgba(30,50,90,.06)}
+.q{font-weight:700;font-size:16px;margin-bottom:8px}
+.a p{margin:6px 0;font-size:16px}
+.formula{background:var(--brand2);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:16px;overflow-x:auto}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.25;margin:0 .18em}
+.frac .num{border-bottom:1px solid currentColor;padding:0 .3em;text-align:center}
+.frac .den{text-align:center;padding:0 .3em}
+.note{background:var(--warn);border-radius:14px;padding:12px 14px;font-size:15px;color:var(--sub);margin:14px 0}
+ul{margin:6px 0;padding-left:20px}li{margin:5px 0;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid var(--line);padding:8px;vertical-align:top}th{background:#f2f5ff}
+footer{font-size:13px;color:var(--sub);padding:0 14px 24px;max-width:760px;margin:0 auto}
+.tag{display:inline-block;background:var(--brand2);color:var(--brand);border-radius:999px;padding:2px 10px;font-size:13px;margin-right:6px}
+</style>
+</head>
+<body>
+<header>
+<h1>高数不定积分课堂笔记</h1>
+<p>2026-12-24｜凑微分、分部积分、三角积分与三角换元、有理函数与根号换元</p>
+</header>
+<main>
+<div class="note">原始 PDF 已归档在课堂笔记、原始文件、2026-12-24 目录。本版公式按正常数学书写排版；讲义中未写完的题目放在最后“待补例题”，没有自行补结果。</div>
+
+<section>
+<h2>一、不定积分基础</h2>
+<div class="card">
+<div class="q">1. 定义</div>
+<div class="a">
+<p>若 F′(x) = f(x)，则 F(x) 是 f(x) 的一个原函数；全体原函数记作：</p>
+<div class="formula">∫ f(x) dx = F(x) + C</div>
+</div>
+</div>
+<div class="card">
+<div class="q">2. 积分、微分与求导的关系</div>
+<ul>
+<li>∫ f′(x) dx = f(x) + C</li>
+<li>∫ d f(x) = f(x) + C</li>
+<li><span class="frac"><span class="num">d</span><span class="den">dx</span></span> ∫ f(x) dx = f(x)</li>
+<li>d(∫ f(x) dx) = f(x) dx</li>
+</ul>
+</div>
+<div class="card">
+<div class="q">3. 常用基本公式</div>
+<div class="formula">∫ k dx = kx + C</div>
+<div class="formula">∫ x<sup>k</sup> dx = <span class="frac"><span class="num">x<sup>k+1</sup></span><span class="den">k+1</span></span> + C，k ≠ -1</div>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">x</span></span> dx = ln|x| + C</div>
+<div class="formula">∫ a<sup>x</sup> dx = <span class="frac"><span class="num">a<sup>x</sup></span><span class="den">ln a</span></span> + C</div>
+<div class="formula">∫ sin x dx = -cos x + C；∫ cos x dx = sin x + C</div>
+<div class="formula">∫ sec²x dx = tan x + C；∫ csc²x dx = -cot x + C</div>
+<div class="formula">∫ sec x tan x dx = sec x + C；∫ csc x cot x dx = -csc x + C</div>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">√(1-x²)</span></span> dx = arcsin x + C</div>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">1+x²</span></span> dx = arctan x + C</div>
+<h3>补充公式</h3>
+<div class="formula">∫ tan x dx = -ln|cos x| + C；∫ cot x dx = ln|sin x| + C</div>
+<div class="formula">∫ sec x dx = ln|sec x + tan x| + C</div>
+<div class="formula">∫ csc x dx = ln|csc x - cot x| + C</div>
+</div>
+</section>
+
+<section>
+<h2>二、凑微分（第一类换元法）</h2>
+<div class="card">
+<div class="q">1. 核心方法</div>
+<p>线性复合结构：</p>
+<div class="formula">∫ f(ax+b) dx = <span class="frac"><span class="num">1</span><span class="den">a</span></span> ∫ f(ax+b) d(ax+b)</div>
+<p>因为 d(ax+b) = a dx，所以积分后要配 <span class="frac"><span class="num">1</span><span class="den">a</span></span>。</p>
+<p>一般复合结构：</p>
+<div class="formula">∫ f(g(x)) g′(x) dx = ∫ f(u) du，u = g(x)</div>
+</div>
+<div class="card">
+<div class="q">2. 常见凑微分</div>
+<ul>
+<li>d ln x = <span class="frac"><span class="num">1</span><span class="den">x</span></span> dx</li>
+<li>e<sup>x</sup> dx = d e<sup>x</sup></li>
+<li>x dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> d(x² + 1)</li>
+<li><span class="frac"><span class="num">1</span><span class="den">√x</span></span> dx = 2 d√x</li>
+<li><span class="frac"><span class="num">1</span><span class="den">x²</span></span> dx = -d<span class="frac"><span class="num">1</span><span class="den">x</span></span></li>
+<li><span class="frac"><span class="num">1</span><span class="den">1+x²</span></span> dx = d arctan x</li>
+<li><span class="frac"><span class="num">1</span><span class="den">√(1-x²)</span></span> dx = d arcsin x</li>
+</ul>
+</div>
+<div class="card">
+<div class="q">3. 典型例题</div>
+<h3>例 1：幂函数复合</h3>
+<div class="formula">∫ (2x+1)<sup>10</sup> dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ∫ (2x+1)<sup>10</sup> d(2x+1) = <span class="frac"><span class="num">(2x+1)<sup>11</sup></span><span class="den">22</span></span> + C</div>
+<h3>例 2：一次分式</h3>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">2x+1</span></span> dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ∫ <span class="frac"><span class="num">1</span><span class="den">2x+1</span></span> d(2x+1) = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ln|2x+1| + C</div>
+<h3>例 3：含 x dx，配成 d(x²)</h3>
+<div class="formula">∫ x cos x² dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ∫ cos x² d(x²) = <span class="frac"><span class="num">1</span><span class="den">2</span></span> sin x² + C</div>
+<div class="formula">∫ <span class="frac"><span class="num">x</span><span class="den">x²+1</span></span> dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ∫ <span class="frac"><span class="num">1</span><span class="den">x²+1</span></span> d(x²+1) = <span class="frac"><span class="num">1</span><span class="den">2</span></span> ln(x²+1) + C</div>
+</div>
+<div class="note">易错点：链式系数不能漏；凑成新变量后必须代回 x；不定积分结果必须保留常数 C。</div>
+</section>
+
+<section>
+<h2>三、分部积分法</h2>
+<div class="card">
+<div class="q">1. 公式</div>
+<p>由乘积求导整理得到：</p>
+<div class="formula">∫ u dv = uv - ∫ v du</div>
+</div>
+<div class="card">
+<div class="q">2. 操作步骤</div>
+<ul>
+<li>把靠后的函数凑到微分后面；</li>
+<li>选定 u，剩余部分作为 dv；</li>
+<li>计算 du = f′(x) dx；</li>
+<li>代入公式，转化为更简单的积分。</li>
+</ul>
+</div>
+<div class="card">
+<div class="q">3. 常见搭配与选法</div>
+<table>
+<tr><th>被积函数类型</th><th>u 的选择</th><th>处理要点</th></tr>
+<tr><td>多项式 × 指数函数</td><td>多项式</td><td>指数函数进入 dv；多项式次数高于 1 时通常分部两次</td></tr>
+<tr><td>多项式 × 三角函数</td><td>多项式</td><td>三角函数进入 dv</td></tr>
+<tr><td>多项式 × 对数函数</td><td>对数函数</td><td>多项式进入 dv</td></tr>
+<tr><td>三角函数 × 指数函数</td><td>任选其一先分部</td><td>分部两次后原式再次出现，解方程求积分</td></tr>
+<tr><td>多项式 × 反三角函数</td><td>反三角函数</td><td>多项式进入 dv；剩余积分可能需要三角换元</td></tr>
+<tr><td>单独对数或反三角函数</td><td>原函数</td><td>直接取 dv = dx</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="q">4. 典型例题</div>
+<h3>例 1：多项式 × 指数函数</h3>
+<div class="formula">∫ xe<sup>x</sup> dx = ∫ x de<sup>x</sup> = xe<sup>x</sup> - ∫ e<sup>x</sup> dx = xe<sup>x</sup> - e<sup>x</sup> + C</div>
+<h3>例 2：多项式 × 三角函数</h3>
+<div class="formula">∫ x sin x dx = -∫ x d cos x = -x cos x + sin x + C</div>
+<h3>例 3：多项式 × 对数函数</h3>
+<div class="formula">∫ x ln x dx = <span class="frac"><span class="num">x²</span><span class="den">2</span></span> ln x - <span class="frac"><span class="num">x²</span><span class="den">4</span></span> + C</div>
+<h3>例 4：指数函数 × 三角函数</h3>
+<p>设 I = ∫ e<sup>x</sup> cos x dx。两次分部后原式重新出现，合并得：</p>
+<div class="formula">I = <span class="frac"><span class="num">1</span><span class="den">2</span></span>(e<sup>x</sup> cos x + e<sup>x</sup> sin x) + C</div>
+<h3>例 5：单独反三角函数</h3>
+<div class="formula">∫ arcsin x dx = x arcsin x + √(1-x²) + C</div>
+</div>
+<div class="card">
+<div class="q">5. 含 f′(x)、f″(x) 的形式</div>
+<div class="formula">∫ x f′(x) dx = x f(x) - ∫ f(x) dx</div>
+<div class="formula">∫ x f″(x) dx = x f′(x) - f(x) + C</div>
+</div>
+<div class="note">易错点：选 u 的目标是让 ∫ v du 比原积分简单；高次多项式通常需要连续分部；指数与三角函数相乘时，第二次分部后要合并原式并解方程。</div>
+</section>
+
+<section>
+<h2>四、三角函数积分与三角换元</h2>
+<div class="card">
+<div class="q">1. 先掌握的三角关系</div>
+<h3>导数关系</h3>
+<ul>
+<li>(sin x)′ = cos x；(cos x)′ = -sin x</li>
+<li>(tan x)′ = sec²x；(cot x)′ = -csc²x</li>
+<li>(sec x)′ = sec x tan x；(csc x)′ = -csc x cot x</li>
+</ul>
+<h3>恒等式</h3>
+<div class="formula">sin²x + cos²x = 1</div>
+<div class="formula">1 + tan²x = sec²x；1 + cot²x = csc²x</div>
+<div class="formula">sin 2x = 2 sin x cos x</div>
+<div class="formula">cos 2x = 2cos²x - 1 = 1 - 2sin²x</div>
+<div class="formula">sin²x = <span class="frac"><span class="num">1 - cos 2x</span><span class="den">2</span></span>；cos²x = <span class="frac"><span class="num">1 + cos 2x</span><span class="den">2</span></span></div>
+</div>
+<div class="card">
+<div class="q">2. sinⁿx、cosⁿx 的处理</div>
+<ul>
+<li><span class="tag">偶次幂</span>先用降幂公式把平方拆开。</li>
+<li><span class="tag">奇次幂</span>保留一个 sin x dx 或 cos x dx，其余部分换成另一个三角函数后换元。</li>
+</ul>
+<h3>例 1：偶次幂降幂</h3>
+<div class="formula">∫ sin²x dx = <span class="frac"><span class="num">x</span><span class="den">2</span></span> - <span class="frac"><span class="num">sin 2x</span><span class="den">4</span></span> + C</div>
+<h3>例 2：奇次幂换元</h3>
+<div class="formula">∫ sin³x dx = -cos x + <span class="frac"><span class="num">cos³x</span><span class="den">3</span></span> + C</div>
+</div>
+<div class="card">
+<div class="q">3. 三角换元适用形式</div>
+<table>
+<tr><th>被积式中的根式</th><th>换元</th><th>化简结果</th></tr>
+<tr><td>√(a² - x²)</td><td>x = a sin t</td><td>a cos t</td></tr>
+<tr><td>√(a² + x²)</td><td>x = a tan t</td><td>a sec t</td></tr>
+<tr><td>√(x² - a²)</td><td>x = a sec t</td><td>a tan t</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="q">4. 三角换元例题</div>
+<div class="formula">∫ <span class="frac"><span class="num">x²</span><span class="den">√(1-x²)</span></span> dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> arcsin x - <span class="frac"><span class="num">1</span><span class="den">2</span></span> x√(1-x²) + C</div>
+<p>步骤：令 x = sin t，dx = cos t dt；积分完成后由 t = arcsin x 代回，并利用 sin 2t = 2x√(1-x²)。</p>
+</div>
+<div class="note">易错点：平方项优先降幂；奇次幂优先保留一个三角函数凑微分；三角换元结束后必须代回 x。</div>
+</section>
+
+<section>
+<h2>五、有理函数积分与根号换元</h2>
+<div class="card">
+<div class="q">1. 一次分母型</div>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">ax+b</span></span> dx = <span class="frac"><span class="num">1</span><span class="den">a</span></span> ln|ax+b| + C</div>
+<div class="formula">∫ (ax+b)<sup>-k</sup> dx = <span class="frac"><span class="num">1</span><span class="den">a</span></span> <span class="frac"><span class="num">(ax+b)<sup>1-k</sup></span><span class="den">1-k</span></span> + C</div>
+</div>
+<div class="card">
+<div class="q">2. 常数除以二次分母</div>
+<ul>
+<li>能分解：写成部分分式 A 除以 x+p，加 B 除以 x+q。</li>
+<li>不能分解：配方后使用 ∫ <span class="frac"><span class="num">1</span><span class="den">u²+a²</span></span> du = <span class="frac"><span class="num">1</span><span class="den">a</span></span> arctan<span class="frac"><span class="num">u</span><span class="den">a</span></span> + C。</li>
+</ul>
+<h3>例 1：可分解二次式</h3>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">x²+3x+2</span></span> dx = ln|x+1| - ln|x+2| + C</div>
+<h3>例 2：不可分解二次式</h3>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">x²+x+1</span></span> dx = <span class="frac"><span class="num">2</span><span class="den">√3</span></span> arctan<span class="frac"><span class="num">2x+1</span><span class="den">√3</span></span> + C</div>
+</div>
+<div class="card">
+<div class="q">3. 分子为一次式的二次分式</div>
+<p>把分子拆成“分母导数的倍数 + 剩余常数项”：分母导数对应部分积分后得到对数；剩余常数部分配方后使用反正切公式。</p>
+</div>
+<div class="card">
+<div class="q">4. 高次幂分母与假分式</div>
+<ul>
+<li>形如 ∫ <span class="frac"><span class="num">x</span><span class="den">(x+a)<sup>k</sup></span></span> dx：令 t = x+a，把分子 x = t-a 展开后逐项积分。</li>
+<li>分子次数不低于分母次数时，先做多项式除法，或在分子上加项、减项，拆成多项式加真分式。</li>
+<li>立方差：x³ - 1 = (x - 1)(x² + x + 1)。</li>
+</ul>
+</div>
+<div class="card">
+<div class="q">5. 根号换元</div>
+<ul>
+<li>单个一次根式：出现 √(ax+b)，令 t = √(ax+b)，x = <span class="frac"><span class="num">t²-b</span><span class="den">a</span></span>，dx = <span class="frac"><span class="num">2t</span><span class="den">a</span></span> dt。</li>
+<li>含指数根式：出现 √(e<sup>x</sup> ± b)，令 t = √(e<sup>x</sup> ± b)，再把 e<sup>x</sup> 和 x 用 t 表示。</li>
+<li>多个不同次方根：同时出现 √[a]x、√[b]x 时，令 t 为 x 的 k 次方根，k 是 a、b 的最小公倍数。</li>
+</ul>
+<h3>例题</h3>
+<div class="formula">∫ <span class="frac"><span class="num">1</span><span class="den">√x + 1</span></span> dx = 2√x - 2 ln(√x + 1) + C</div>
+<p>步骤：令 t = √x，则 x = t²，dx = 2t dt；积分后再代回 t = √x。</p>
+</div>
+<div class="note">易错点：部分分式系数要按分子对应系数求解；配方完成后再套反正切公式；根号换元不能只替换被积函数，还要写出 dx；最后全部代回 x。</div>
+</section>
+
+<section>
+<h2>六、讲义中待补例题</h2>
+<div class="card">
+<ul>
+<li>∫ x ln²x dx</li>
+<li>∫ ln²x dx</li>
+<li>∫ (arcsin x)² dx</li>
+<li>∫ sin√x dx</li>
+<li>∫ cos(ln x) dx</li>
+<li>∫ <span class="frac"><span class="num">1</span><span class="den">3sin²x + 2cos²x</span></span> dx</li>
+<li>∫ <span class="frac"><span class="num">1</span><span class="den">(sin x + cos x)²</span></span> dx</li>
+</ul>
+</div>
+</section>
+<section>
+<h2>七、复习顺序</h2>
+<div class="card">
+<ul>
+<li>先默写基本积分公式和常见凑微分；</li>
+<li>再练分部积分的五类搭配；</li>
+<li>三角函数积分先分清偶次降幂、奇次换元；</li>
+<li>最后处理有理函数拆分和根号换元。</li>
+</ul>
+</div>
+</section>
+</main>
+<footer>课堂讲义整理版；公式与典型例题已复核。不确定处主要来自手写 PDF 的个别字迹。</footer>
+</body>
+</html>
