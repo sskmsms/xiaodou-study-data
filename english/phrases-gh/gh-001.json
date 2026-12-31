@@ -1,5 +1,4 @@
-{
-  "schemaVersion": 1,
+{"schemaVersion": 1,
   "module": "phraseCards",
   "letterRange": "G-H",
   "sourceFile": "G、H字母开头（短语）.docx",
@@ -7,28 +6,3 @@
   "generatedAt": "2026-12-31T06:23:23.569Z",
   "count": 109,
   "phrases": [
-    {
-      "no": 392,
-      "id": "phr-gh-7e4aca84d1f2",
-      "sourceType": "phrase",
-      "phrase": "get across",
-      "meanings": [
-        "使被理解；讲清楚"
-      ],
-      "examples": [
-        {
-          "en": "He got his idea across to us.",
-          "zh": "他把自己的想法讲清楚给我们了。"
-        }
-      ],
-      "text": "get across使被理解；讲清楚　　例：He got his idea across to us.　译：他把自己的想法讲清楚给我们了。",
-      "letterRange": "G",
-      "headLetter": "G",
-      "segment": "G-H",
-      "section": "动词g、h开头",
-      "sourceFile": "G、H字母开头（短语）.docx",
-      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
-      "updatedAt": "2026-12-31T06:23:23.569Z",
-      "kind": "phrase",
-      "_imported": true
-    },
