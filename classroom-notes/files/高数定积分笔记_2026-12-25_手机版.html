@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高数定积分课堂笔记｜2026-12-25</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#172033;--sub:#5b6475;--line:#e4e8f0;--brand:#3568ff;--brand2:#eef3ff;--warn:#fff4e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif;line-height:1.75}
+header{padding:24px 16px 14px;background:linear-gradient(135deg,#3568ff,#7aa2ff);color:#fff}
+header h1{margin:0 0 8px;font-size:21px}
+header p{margin:0;opacity:.92;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:12px 14px 36px}
+section{margin:18px 0}
+h2{font-size:19px;margin:14px 0 10px;padding-left:10px;border-left:4px solid var(--brand)}
+h3{font-size:16px;margin:12px 0 8px;color:var(--brand)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 2px 10px rgba(30,50,90,.06)}
+.q{font-weight:700;font-size:16px;margin-bottom:8px}
+.a p{margin:6px 0;font-size:16px}
+.formula{background:var(--brand2);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:16px;overflow-x:auto}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:1.25;margin:0 .18em}
+.frac .num{border-bottom:1px solid currentColor;padding:0 .3em;text-align:center}
+.frac .den{text-align:center;padding:0 .3em}
+.note{background:var(--warn);border-radius:14px;padding:12px 14px;font-size:15px;color:var(--sub);margin:14px 0}
+ul,ol{margin:6px 0;padding-left:20px}li{margin:5px 0;font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border:1px solid var(--line);padding:8px;vertical-align:top}th{background:#f2f5ff}
+footer{font-size:13px;color:var(--sub);padding:0 14px 24px;max-width:760px;margin:0 auto}
+.tag{display:inline-block;background:var(--brand2);color:var(--brand);border-radius:999px;padding:2px 10px;font-size:13px;margin-right:6px}
+</style>
+</head>
+<body>
+<header>
+<h1>高数定积分课堂笔记</h1>
+<p>2026-12-25｜定义、几何意义、性质、换元与分部积分、奇偶函数及绝对值积分</p>
+</header>
+<main>
+<div class="note">原始 PDF 已归档在课堂笔记、原始文件、2026-12-25 目录。公式按正常数学书写排版；讲义未写完的题目放在最后“待补例题”，没有自行补结果。</div>
+
+<section>
+<h2>一、定积分的定义</h2>
+<div class="card">
+<div class="q">1. 分割、近似、求和、取极限</div>
+<div class="a">
+<p>设 y = f(x)，f(x) ≥ 0，曲线 y = f(x) 在区间 [a, b] 上与 x 轴围成曲边梯形面积 S。</p>
+<ol>
+<li><b>分割</b>：把 [a, b] 分成 n 个小区间 [x<sub>0</sub>, x<sub>1</sub>]，[x<sub>1</sub>, x<sub>2</sub>]，…，[x<sub>n-1</sub>, x<sub>n</sub>]，其中 a = x<sub>0</sub>，b = x<sub>n</sub>；小区间长度记为 Δx<sub>i</sub>。</li>
+<li><b>近似</b>：取点 ξ<sub>i</sub> ∈ [x<sub>i-1</sub>, x<sub>i</sub>]，小曲边梯形近似为小矩形，面积为 f(ξ<sub>i</sub>)Δx<sub>i</sub>。</li>
+<li><b>求和</b>：黎曼和为 S<sub>矩</sub> = Σ f(ξ<sub>i</sub>)Δx<sub>i</sub>。</li>
+<li><b>取极限</b>：当小区间长度最大值趋于 0 时，得到定积分。</li>
+</ol>
+<div class="formula">S = lim Σ f(ξ<sub>i</sub>)Δx<sub>i</sub> = ∫<sub>a</sub><sup>b</sup> f(x) dx</div>
+</div>
+</div>
+<div class="card">
+<div class="q">2. 记号说明</div>
+<ul>
+<li>a 是积分下限，b 是积分上限。</li>
+<li>f(x) 是被积函数，dx 是积分微元。</li>
+<li>定积分 ∫<sub>a</sub><sup>b</sup> f(x) dx 是一个数值，不再含有自由变量 x。</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>二、定积分的几何意义</h2>
+<div class="card">
+<div class="q">1. 四种符号情形</div>
+<table>
+<tr><th>函数符号</th><th>上下限关系</th><th>定积分结果</th></tr>
+<tr><td>f(x) ≥ 0</td><td>a &lt; b</td><td>∫<sub>a</sub><sup>b</sup> f(x) dx = S</td></tr>
+<tr><td>f(x) ≥ 0</td><td>a &gt; b</td><td>∫<sub>a</sub><sup>b</sup> f(x) dx = -S</td></tr>
+<tr><td>f(x) ≤ 0</td><td>a &lt; b</td><td>∫<sub>a</sub><sup>b</sup> f(x) dx = -S</td></tr>
+<tr><td>f(x) ≤ 0</td><td>a &gt; b</td><td>∫<sub>a</sub><sup>b</sup> f(x) dx = S</td></tr>
+</table>
+</div>
+<div class="card">
+<div class="q">2. 函数有正有负时</div>
+<p>定积分表示曲线与 x 轴围成面积的代数和：x 轴上方面积减去下方面积。若 c ∈ (a, b)，上方面积为 S<sub>1</sub>，下方面积为 S<sub>2</sub>，则：</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = ∫<sub>a</sub><sup>c</sup> f(x) dx + ∫<sub>c</sub><sup>b</sup> f(x) dx = S<sub>1</sub> - S<sub>2</sub></div>
+</div>
+</section>
+
+<section>
+<h2>三、数列求和极限化为定积分</h2>
+<div class="card">
+<div class="q">1. 基本对应关系</div>
+<p>把 [0, 1] 分成 n 等份，每份长度为 <span class="frac"><span class="num">1</span><span class="den">n</span></span>，取 x<sub>i</sub> = <span class="frac"><span class="num">i</span><span class="den">n</span></span>，则：</p>
+<div class="formula">lim Σ <span class="frac"><span class="num">1</span><span class="den">n</span></span> f(<span class="frac"><span class="num">i</span><span class="den">n</span></span>) = ∫<sub>0</sub><sup>1</sup> f(x) dx</div>
+<ol>
+<li>先写出数列第 i 项，变形出 <span class="frac"><span class="num">1</span><span class="den">n</span></span> 和 <span class="frac"><span class="num">i</span><span class="den">n</span></span>；</li>
+<li>把 <span class="frac"><span class="num">1</span><span class="den">n</span></span> 换成 dx，把 <span class="frac"><span class="num">i</span><span class="den">n</span></span> 换成 x；</li>
+<li>由 x = <span class="frac"><span class="num">i</span><span class="den">n</span></span> ∈ [0, 1] 确定积分区间。</li>
+</ol>
+</div>
+<div class="card">
+<div class="q">2. 讲义例题</div>
+<h3>例 1</h3>
+<div class="formula">lim Σ <span class="frac"><span class="num">1</span><span class="den">n</span></span> sin(<span class="frac"><span class="num">i</span><span class="den">n</span></span>) = ∫<sub>0</sub><sup>1</sup> sin x dx</div>
+<h3>例 2</h3>
+<div class="formula">lim Σ <span class="frac"><span class="num">1</span><span class="den">n + i</span></span> = ∫<sub>0</sub><sup>1</sup> <span class="frac"><span class="num">dx</span><span class="den">1 + x</span></span></div>
+<h3>例 3</h3>
+<div class="formula">lim Σ <span class="frac"><span class="num">n</span><span class="den">n² + i²</span></span> = ∫<sub>0</sub><sup>1</sup> <span class="frac"><span class="num">dx</span><span class="den">1 + x²</span></span></div>
+</div>
+</section>
+
+<section>
+<h2>四、定积分的性质</h2>
+<div class="card">
+<div class="q">1. 上下限相同</div>
+<div class="formula">∫<sub>a</sub><sup>a</sup> f(x) dx = 0</div>
+<p>常数因子可以提到积分号外：</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> t f(x) dx = t ∫<sub>a</sub><sup>b</sup> f(x) dx</div>
+</div>
+<div class="card">
+<div class="q">2. 交换上下限</div>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = -∫<sub>b</sub><sup>a</sup> f(x) dx</div>
+<p>下限大于上限时，小区间长度为负，因此定积分变号。</p>
+</div>
+<div class="card">
+<div class="q">3. 积分区间可加性</div>
+<p>对任意常数 c：</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = ∫<sub>a</sub><sup>c</sup> f(x) dx + ∫<sub>c</sub><sup>b</sup> f(x) dx</div>
+</div>
+<div class="card">
+<div class="q">4. 比较性质</div>
+<p>若 a &lt; b，且 f(x) ≤ g(x)，则：</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx ≤ ∫<sub>a</sub><sup>b</sup> g(x) dx</div>
+</div>
+<div class="card">
+<div class="q">5. 绝对值不等式</div>
+<div class="formula">|∫<sub>a</sub><sup>b</sup> f(x) dx| ≤ ∫<sub>a</sub><sup>b</sup> |f(x)| dx</div>
+<p>左边是代数和的绝对值，右边是全部面积之和。</p>
+</div>
+</section>
+
+<section>
+<h2>五、定积分的基本计算方法</h2>
+<div class="card">
+<div class="q">1. 牛顿–莱布尼茨公式</div>
+<p>若 F(x) 是 f(x) 的一个原函数，则：</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = F(b) - F(a)</div>
+</div>
+<div class="card">
+<div class="q">2. 定积分换元法</div>
+<p>令 x = g(t)。把 x = a 代入解出下限 t = α；把 x = b 代入解出上限 t = β：</p>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f(x) dx = ∫<sub>α</sub><sup>β</sup> f(g(t)) g′(t) dt</div>
+<ul>
+<li>换元后必须同时更换积分上下限；</li>
+<li>求出关于 t 的原函数后，直接代入新上下限，不必代回 x；</li>
+<li>换元函数应保证对应关系和导数存在。</li>
+</ul>
+</div>
+<div class="card">
+<div class="q">3. 定积分分部积分法</div>
+<div class="formula">∫<sub>a</sub><sup>b</sup> f dg = fg|<sub>a</sub><sup>b</sup> - ∫<sub>a</sub><sup>b</sup> g df</div>
+<div class="formula">= f(b)g(b) - f(a)g(a) - ∫<sub>a</sub><sup>b</sup> g(x) f′(x) dx</div>
+</div>
+</section>
+
+<section>
+<h2>六、讲义典型例题</h2>
+<div class="card">
+<div class="q">例 1：根式换元</div>
+<div class="formula">∫<sub>0</sub><sup>3</sup> <span class="frac"><span class="num">x</span><span class="den">√(1 + x)</span></span> dx</div>
+<p>令 t = √(1 + x)，则 x = t² - 1，dx = 2t dt。x = 0 时 t = 1；x = 3 时 t = 2。</p>
+<div class="formula">= ∫<sub>1</sub><sup>2</sup> 2(t² - 1) dt = 2(<span class="frac"><span class="num">t³</span><span class="den">3</span></span> - t)|<sub>1</sub><sup>2</sup> = <span class="frac"><span class="num">8</span><span class="den">3</span></span></div>
+</div>
+<div class="card">
+<div class="q">例 2：含 e<sup>x</sup> 的根式换元</div>
+<div class="formula">∫<sub>0</sub><sup>ln 2</sup> √(e<sup>x</sup> - 1) dx</div>
+<p>令 t = √(e<sup>x</sup> - 1)，则 e<sup>x</sup> = t² + 1，x = ln(t² + 1)，dx = <span class="frac"><span class="num">2t</span><span class="den">t² + 1</span></span> dt。x = 0 时 t = 0；x = ln 2 时 t = 1。</p>
+<div class="formula">= ∫<sub>0</sub><sup>1</sup> <span class="frac"><span class="num">2t²</span><span class="den">t² + 1</span></span> dt = ∫<sub>0</sub><sup>1</sup> (2 - <span class="frac"><span class="num">2</span><span class="den">t² + 1</span></span>) dt</div>
+<div class="formula">= (2t - 2 arctan t)|<sub>0</sub><sup>1</sup> = 2 - <span class="frac"><span class="num">π</span><span class="den">2</span></span></div>
+</div>
+<div class="card">
+<div class="q">例 3：三角换元</div>
+<table>
+<tr><th>被积根式</th><th>换元</th><th>化简结果</th><th>参数范围</th></tr>
+<tr><td>√(a² - x²)</td><td>x = a sin t</td><td>a cos t</td><td>t ∈ [-<span class="frac"><span class="num">π</span><span class="den">2</span></span>, <span class="frac"><span class="num">π</span><span class="den">2</span></span>]</td></tr>
+<tr><td>√(a² + x²)</td><td>x = a tan t</td><td>a sec t</td><td>t ∈ (-<span class="frac"><span class="num">π</span><span class="den">2</span></span>, <span class="frac"><span class="num">π</span><span class="den">2</span></span>)</td></tr>
+</table>
+<p>讲义例题：</p>
+<div class="formula">∫<sub>-1</sub><sup><span class="frac"><span class="num">1</span><span class="den">2</span></span></sup> √(1 - x²) dx</div>
+<p>令 x = sin t，则 dx = cos t dt。x = -1 时 t = -<span class="frac"><span class="num">π</span><span class="den">2</span></span>；x = <span class="frac"><span class="num">1</span><span class="den">2</span></span> 时 t = <span class="frac"><span class="num">π</span><span class="den">6</span></span>。</p>
+<div class="formula">= ∫<sub>-π/2</sub><sup>π/6</sup> cos²t dt = (<span class="frac"><span class="num">1</span><span class="den">2</span></span>t + <span class="frac"><span class="num">1</span><span class="den">4</span></span> sin 2t)|<sub>-π/2</sub><sup>π/6</sup> = <span class="frac"><span class="num">π</span><span class="den">3</span></span> + <span class="frac"><span class="num">√3</span><span class="den">8</span></span></div>
+</div>
+</section>
+
+<section>
+<h2>七、利用几何意义计算圆面积积分</h2>
+<div class="card">
+<p>上半圆方程为 y = √(a² - x²)，满足 x² + y² = a²。</p>
+<h3>半圆面积</h3>
+<div class="formula">∫<sub>-a</sub><sup>a</sup> √(a² - x²) dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span> πa²</div>
+<h3>四分之一圆面积</h3>
+<div class="formula">∫<sub>-a</sub><sup>0</sup> √(a² - x²) dx = ∫<sub>0</sub><sup>a</sup> √(a² - x²) dx = <span class="frac"><span class="num">1</span><span class="den">4</span></span> πa²</div>
+</div>
+</section>
+
+<section>
+<h2>八、对称区间上的奇偶函数积分：偶倍奇零</h2>
+<div class="card">
+<div class="q">1. 结论</div>
+<div class="formula">∫<sub>-a</sub><sup>a</sup> f(x) dx = 0，f(x) 为奇函数；= 2∫<sub>0</sub><sup>a</sup> f(x) dx，f(x) 为偶函数。</div>
+<p>记忆口诀：<b>偶倍奇零</b>。</p>
+</div>
+<div class="card">
+<div class="q">2. 例题</div>
+<h3>例 1</h3>
+<div class="formula">∫<sub>-1</sub><sup>1</sup> x² sin x dx = 0</div>
+<p>x² 是偶函数，sin x 是奇函数，乘积为奇函数；在对称区间 [-1, 1] 上积分值为 0。</p>
+<h3>例 2</h3>
+<div class="formula">∫<sub>-1</sub><sup>1</sup> x² sin(x + 1) dx</div>
+<p>被积函数既不是奇函数，也不是偶函数，不能直接使用“偶倍奇零”；讲义标注需用分部积分处理。</p>
+</div>
+</section>
+
+<section>
+<h2>九、含绝对值的定积分</h2>
+<div class="card">
+<div class="q">1. 处理方法</div>
+<p>先判断绝对值内表达式的正负，找到变号点；在变号点处拆分积分区间，再分别去掉绝对值。</p>
+</div>
+<div class="card">
+<div class="q">2. 讲义例题</div>
+<div class="formula">∫<sub>-1</sub><sup>0</sup> |x| dx = ∫<sub>-1</sub><sup>0</sup> (-x) dx = <span class="frac"><span class="num">1</span><span class="den">2</span></span></div>
+<div class="formula">∫<sub>-1</sub><sup>1</sup> |x| dx = 2∫<sub>0</sub><sup>1</sup> x dx = 1</div>
+<div class="formula">∫<sub>-1</sub><sup>1</sup> x|x| dx = 0</div>
+<p>x|x| 是奇函数，对称区间上积分为 0。</p>
+</div>
+<div class="card">
+<div class="q">3. 带平移绝对值的拆分</div>
+<div class="formula">∫<sub>-2</sub><sup>1</sup> x|x + 1| dx = ∫<sub>-2</sub><sup>-1</sup> -x(x + 1) dx + ∫<sub>-1</sub><sup>1</sup> x(x + 1) dx</div>
+<p>变号点为 x = -1；讲义此处结果未写完，列入待补例题。</p>
+</div>
+<div class="card">
+<div class="q">4. 对称区间上的根式例题</div>
+<div class="formula">∫<sub>-π</sub><sup>π</sup> (x + 1)√(1 - cos x) dx</div>
+<p>拆分后第一项 x√(1 - cos x) 是奇函数，在对称区间上为 0；第二项为偶函数：</p>
+<div class="formula">原式 = 2∫<sub>0</sub><sup>π</sup> √(1 - cos x) dx</div>
+<p>利用 1 - cos x = 2 sin²<span class="frac"><span class="num">x</span><span class="den">2</span></span>，在 [0, π] 上 sin<span class="frac"><span class="num">x</span><span class="den">2</span></span> ≥ 0：</p>
+<div class="formula">原式 = 2√2 ∫<sub>0</sub><sup>π</sup> sin<span class="frac"><span class="num">x</span><span class="den">2</span></span> dx = 4√2</div>
+</div>
+</section>
+
+<section>
+<h2>十、易错点小结</h2>
+<div class="card">
+<ol>
+<li><b>换元必换限</b>：定积分换元后，上下限要随新变量一起改变。</li>
+<li><b>定积分是数值</b>：计算结果不再含 x；上下限相同的积分为 0。</li>
+<li><b>区分面积与代数和</b>：全部面积之和用 ∫|f(x)| dx；定积分本身是上方面积减下方面积。</li>
+<li><b>奇偶性只适用于对称区间</b>：区间不是 [-a, a] 时，不能直接套用“偶倍奇零”。</li>
+<li><b>绝对值先拆分再积分</b>：不要忽略变号点；分段后注意每一段内的符号。</li>
+<li><b>比较性质要求下限小于上限</b>：若 a &gt; b，不能直接比较两个定积分的大小。</li>
+</ol>
+</div>
+<div class="note"><b>待补例题</b><br>
+1. ∫<sub>-2</sub><sup>1</sup> x|x + 1| dx：讲义只完成区间拆分，结果待补。<br>
+2. ∫<sub>0</sub><sup>π</sup> √(1 + cos 2x) dx：讲义完成配方与分段思路，最终结果待补。<br>
+3. ∫<sub>-1</sub><sup>1</sup> x² sin(x + 1) dx：非奇非偶，需分部积分继续计算。</div>
+</section>
+
+<footer>来源：本地课堂讲义《定积分计算.pdf》；例题结果已按讲义步骤复核，手写未完成处标注为待补。考试范围以浙江省教育考试院现行专升本高数大纲为准。</footer>
+</main>
+</body>
+</html>
