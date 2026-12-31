@@ -1,6 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
-  "days": {},
-  "note": "每日任务由学习计划生成后写入；空对象表示暂未上传云端任务。"
+  "updatedAt": "2026-12-31T13:13:41+08:00",
+  "days": {
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "weekday": "周四",
+      "stage": "P1",
+      "mathTasks": [],
+      "englishTasks": [
+        {
+          "date": "2026-12-31",
+          "weekday": "周四",
+          "stage": "P1",
+          "slot": "20:10-21:10",
+          "minutes": 60,
+          "subject": "英语",
+          "task": "精读：上周做错的那篇原文，逐句划主谓宾＋查生词",
+          "output": "长难句 3 个，生词 15 个"
+        }
+      ],
+      "mixedTasks": [
+        {
+          "date": "2026-12-31",
+          "weekday": "周四",
+          "stage": "P1",
+          "slot": "19:00-20:00",
+          "minutes": 60,
+          "subject": "日课",
+          "task": "单词＋公式默写＋计算基本功",
+          "output": "同上"
+        }
+      ],
+      "plannedMinutes": 120,
+      "review": null,
+      "status": null,
+      "policyNote": null,
+      "source": {
+        "file": "xiaodou-workbench/www/tools/seed_data.json",
+        "selector": "tasks[date==2026-12-31]",
+        "note": "源数据为扁平 tasks；英语任务按 subject 归类，混合日课保留在 mixedTasks，未强行归类。完成状态、复盘、策略说明和 12:30 对话生成的详细题单均未写入结构化源文件，因此不凭对话记忆补写。"
+      }
+    }
+  },
+  "note": "每日任务由学习计划生成后写入；本次校验仅合并本地结构化 seed_data.json 中 2026-12-31 的任务，未写入对话临时题单或个人健康数据。"
 }
