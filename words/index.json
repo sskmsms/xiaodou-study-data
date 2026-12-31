@@ -3,9 +3,11 @@
   "updatedAt": "2026-12-31",
   "counts": {
     "words": 781,
-    "phrases": 391
+    "phrases": 500
   },
   "source": "专升本英语单词卡片小程序",
   "fullDataPath": "words/full.json",
-  "note": "当前完整词库随 App/HTML 内置；云端索引用于版本检查和后续增量更新。"
+  "phraseIndexPath": "english/phrase-cards-index.json",
+  "phraseShardPath": "english/phrases-gh/gh-001.json",
+  "note": "完整词库随 App/HTML 内置；增量短语通过 phraseIndexPath 索引与 phraseShardPath 分片发布；本机标记与复习进度仅保存在本地，不写入仓库。"
 }
