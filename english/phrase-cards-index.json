@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "module": "phraseCards",
+  "letterRange": "G-H",
+  "updatedAt": "2026-12-31T06:23:23.569Z",
+  "generatedAt": "2026-12-31T06:23:23.569Z",
+  "counts": {
+    "phrases": 109,
+    "added": 109,
+    "updated": 3,
+    "skipped": 0
+  },
+  "sourceFile": "G、H字母开头（短语）.docx",
+  "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+  "mergePolicy": "按 stableId/规范化短语合并；云端只提供学习内容，不包含任何本机标记、复习进度；客户端合并时本机进度优先，云端空字段不覆盖本地。",
+  "files": [
+    {
+      "path": "english/phrases-gh/gh-001.json",
+      "sha256": "fa1fab81f92dfabf40d91f9eb9f80aeacaea02f52b22ccf2fd80ba647b1f45d8",
+      "size": 90775,
+      "letterRange": "G-H",
+      "sourceFile": "G、H字母开头（短语）.docx"
+    }
+  ]
+}
