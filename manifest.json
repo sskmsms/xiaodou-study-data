@@ -14,6 +14,12 @@
       "path": "words/index.json",
       "description": "单词与短语索引；完整词库可随 App 包内置"
     },
+    "phraseCards": {
+      "enabled": true,
+      "path": "english/phrase-cards-index.json",
+      "description": "专升本英语短语增量索引；按 SHA-256 校验分片，仅包含公开学习内容；本机标记与复习进度不写入仓库",
+      "updatedAt": "2026-12-31T07:20:00.000Z"
+    },
     "formulaPractice": {
       "enabled": true,
       "path": "formula/index.json",
