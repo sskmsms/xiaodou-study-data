@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "module": "phraseCards",
+  "letterRange": "G-H",
+  "part": 3,
+  "partCount": 16,
+  "sourceFile": "G、H字母开头（短语）.docx",
+  "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+  "generatedAt": "2026-12-31T06:23:23.569Z",
+  "count": 7,
+  "phrases": [
+    {
+      "no": 394,
+      "id": "phr-gh-f0f6118f63ce",
+      "sourceType": "phrase",
+      "phrase": "get back",
+      "meanings": ["回来", "取回"],
+      "examples": [
+        {"en": "He got back at six.", "zh": "他六点回来了。"},
+        {"en": "I got my book back.", "zh": "我把书取回来了。"}
+      ],
+      "text": "get back① 回来② 取回　　例：He got back at six.　译：他六点回来了。　　例：I got my book back.　译：我把书取回来了。",
+      "letterRange": "G",
+      "headLetter": "G",
+      "segment": "G-H",
+      "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    }
+  ]
+}
