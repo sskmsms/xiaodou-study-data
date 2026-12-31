@@ -18,6 +18,13 @@
       "enabled": true,
       "path": "formula/index.json",
       "description": "高数公式练习配置"
+    },
+    "classroomNotes": {
+      "enabled": true,
+      "path": "classroom-notes/index.json",
+      "fileBase": "classroom-notes/files/",
+      "description": "数学课堂笔记 HTML 归档索引；仅含学习内容，按 SHA-256 校验；缺稿不伪装为可打开文件",
+      "updatedAt": "2026-12-31"
     }
   },
   "personalData": {
