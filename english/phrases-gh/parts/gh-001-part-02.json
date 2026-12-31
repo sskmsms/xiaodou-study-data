@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "module": "phraseCards",
+  "letterRange": "G-H",
+  "part": 2,
+  "partCount": 16,
+  "sourceFile": "G、H字母开头（短语）.docx",
+  "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+  "generatedAt": "2026-12-31T06:23:23.569Z",
+  "count": 7,
+  "phrases": [
+    {
+      "no": 393,
+      "id": "phr-gh-aac1b87f4b13",
+      "sourceType": "phrase",
+      "phrase": "get along with",
+      "meanings": [
+        "与……相处",
+        "进展"
+      ],
+      "examples": [
+        {
+          "en": "He gets along well with his classmates.",
+          "zh": "他和同学相处得很好。"
+        },
+        {
+          "en": "How are you getting along with your work?",
+          "zh": "你的工作进展如何？"
+        }
+      ],
+      "text": "get along with① 与……相处② 进展　　例：He gets along well with his classmates.　译：他和同学相处得很好。　　例：How are you getting along with your work?　译：你的工作进展如何？",
+      "letterRange": "G",
+      "headLetter": "G",
+      "segment": "G-H",
+      "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    },
+    {
+      "no": 409,
+      "id": "phr-gh-b588e91a217c",
+      "sourceType": "phrase",
+      "phrase": "give up",
+      "meanings": [
+        "放弃"
+      ],
+      "examples": [
+        {
+          "en": "Do not give up your dream.",
+          "zh": "别放弃你的梦想。"
+        }
+      ],
+      "text": "give up放弃　　例：Do not give up your dream.　译：别放弃你的梦想。",
+      "letterRange": "G",
+      "headLetter": "G",
+      "segment": "G-H",
+      "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    },
+    {
+      "no": 425,
+      "id": "phr-gh-9363f9e3bfbe",
+      "sourceType": "phrase",
+      "phrase": "glare at",
+      "meanings": [
+        "怒视"
+      ],
+      "examples": [
+        {
+          "en": "She glared at the noisy boy.",
+          "zh": "她怒视着那个吵闹的男孩。"
+        }
+      ],
+      "text": "glare at怒视　　例：She glared at the noisy boy.　译：她怒视着那个吵闹的男孩。",
+      "letterRange": "G",
+      "headLetter": "G",
+      "segment": "G-H",
+      "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    },
+    {
+      "no": 441,
+      "id": "phr-gh-cd3502fd9056",
+      "sourceType": "phrase",
+      "phrase": "help out",
+      "meanings": [
+        "帮助解决困难"
+      ],
+      "examples": [
+        {
+          "en": "He helped me out with the work.",
+          "zh": "他帮我解决了工作上的难处。"
+        }
+      ],
+      "text": "help out帮助解决困难　　例：He helped me out with the work.　译：他帮我解决了工作上的难处。",
+      "letterRange": "H",
+      "headLetter": "H",
+      "segment": "G-H",
+      "section": "动词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    },
+    {
+      "no": 457,
+      "id": "phr-gh-a2a0ad2afcfd",
+      "sourceType": "phrase",
+      "phrase": "the gap between",
+      "meanings": [
+        "……之间的差距"
+      ],
+      "examples": [
+        {
+          "en": "The gap between the two sides is wide.",
+          "zh": "双方的差距很大。"
+        }
+      ],
+      "text": "the gap between……之间的差距　　例：The gap between the two sides is wide.　译：双方的差距很大。",
+      "letterRange": "G",
+      "headLetter": "G",
+      "segment": "G-H",
+      "section": "名词g、h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    },
+    {
+      "no": 473,
+      "id": "phr-gh-79f15f445597",
+      "sourceType": "phrase",
+      "phrase": "be gone",
+      "meanings": [
+        "不见了；走了"
+      ],
+      "examples": [
+        {
+          "en": "My pen is gone.",
+          "zh": "我的笔不见了。"
+        }
+      ],
+      "text": "be gone不见了；走了　　例：My pen is gone.　译：我的笔不见了。",
+      "letterRange": "G",
+      "headLetter": "G",
+      "segment": "G-H",
+      "section": "四、形容词与分词搭配",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    },
+    {
+      "no": 489,
+      "id": "phr-gh-7ec439ba2d9b",
+      "sourceType": "phrase",
+      "phrase": "in half",
+      "meanings": [
+        "分成两半"
+      ],
+      "examples": [
+        {
+          "en": "Cut the apple in half.",
+          "zh": "把苹果切成两半。"
+        }
+      ],
+      "text": "in half分成两半　　例：Cut the apple in half.　译：把苹果切成两半。",
+      "letterRange": "H",
+      "headLetter": "H",
+      "segment": "G-H",
+      "section": "副词、介词等g、 h开头",
+      "sourceFile": "G、H字母开头（短语）.docx",
+      "sourceSha256": "4f37f3b63bc4480bf4891cd3e288e7490498aac8465d0ddd50fdbf952cf83655",
+      "updatedAt": "2026-12-31T06:23:23.569Z",
+      "kind": "phrase",
+      "_imported": true
+    }
+  ]
+}
