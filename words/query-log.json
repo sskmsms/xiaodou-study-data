@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "module": "wordQueryLog",
+  "updatedAt": "2027-01-01T08:45:00Z",
+  "count": 1,
+  "records": [
+    {
+      "id": "word-query-20270101-consistency",
+      "queriedAt": "2027-01-01T08:45:00Z",
+      "word": "consistency",
+      "phonetic": "/kənˈsɪstənsi/",
+      "meanings": [
+        "n. 一致性；连贯性",
+        "n. 黏稠度；稠度",
+        "n.（统计/计量）一致性；相合性"],
+      "wordFamily": {
+        "adjective": "consistent",
+        "adverb": "consistently"},
+      "status": "queried",
+      "source": "conversation-query",
+      "addedToLocalVocab": true,
+      "localVocabNo": 782,
+      "note": "由用户在对话中查询后自动记录；默认状态为已查询/学习中，未标记为不熟悉。"
+    }
+  ]
+}
