@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:13:41+08:00",
+  "updatedAt": "2027-01-01T12:45:55+08:00",
   "days": {
     "2026-12-31": {
       "date": "2026-12-31",
@@ -40,6 +40,147 @@
         "selector": "tasks[date==2026-12-31]",
         "note": "源数据为扁平 tasks；英语任务按 subject 归类，混合日课保留在 mixedTasks，未强行归类。完成状态、复盘、策略说明和 12:30 对话生成的详细题单均未写入结构化源文件，因此不凭对话记忆补写。"
       }
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "stage": "浙江专升本强化训练阶段：数学以积分计算、微分方程、分段函数、面积体积和级数混合巩固为主；英语轮换为选词填空与简短回答。每日题量为训练安排，不代表官方真题完整卷面。",
+      "mathTasks": [
+        {
+          "slot": "数学选择组",
+          "subject": "选择题（真题口径5题×4分，共20分）",
+          "minutes": 20,
+          "difficultyMix": "建议基础4题、中档1题；全天按基础约50%、中档约35%、难题约15%混合。",
+          "questions": [
+            "1. 求极限：lim(x→0) sin(3x)/x。",
+            "2. 设 f(x)=sin(ax)/x（x≠0），f(0)=2。若 f(x) 在 x=0 处连续，求 a。",
+            "3. 设 y=x³−2x+1，求 y′(1)。",
+            "4. 计算定积分：∫₀¹ x² dx。",
+            "5. 已知向量 a=(1,2,3)，b=(2,−1,0)，判断 a 与 b 的位置关系。"
+          ],
+          "requirement": "选择题也要保留关键依据：极限变形、连续性条件、求导公式、积分公式或向量点积判断；不确定的题目标记“待复核”，不要只写选项。"
+        },
+        {
+          "slot": "数学填空组",
+          "subject": "填空题（真题口径10题×4分，共40分）",
+          "minutes": 25,
+          "difficultyMix": "建议基础5题、中档5题。",
+          "questions": [
+            "1. 求 (e^(2x))′。",
+            "2. 求 (ln x / x)′。",
+            "3. 求 ∫(2x+1) dx，结果保留常数 C。",
+            "4. 计算 ∫₀^π sin x dx。",
+            "5. 求 ∫ x e^(x²) dx，结果保留常数 C。",
+            "6. 求 ∫ x e^x dx，结果保留常数 C。",
+            "7. 求 d/dx ∫₀^(x²) e^t dt。",
+            "8. 求一阶线性微分方程 y′+y=e^(−x) 的通解。",
+            "9. 求级数 Σ(n=1→∞) 1/2^n 的和。",
+            "10. 求平面 2x−y+2z=3 与原点之间的距离。"
+          ],
+          "requirement": "不定积分不得漏 C；定积分写清上下限代入；变限积分注意上限为 x² 时的链式法则；微分方程先判断类型，再写积分因子或分离变量过程。"
+        },
+        {
+          "slot": "数学计算组",
+          "subject": "计算题（真题口径8题，共60分）",
+          "minutes": 35,
+          "difficultyMix": "前4题基础，第5—6题中档，第7—8题偏难；偏难题允许先写关键步骤，不要求一次做到最简。",
+          "questions": [
+            "1. 求极限：lim(x→0) (1−cos x)/x²。",
+            "2. 设 y=x² ln x，求 y′。",
+            "3. 求曲线 y=x³ 在 x=1 处的切线方程。",
+            "4. 求 ∫ sin³x cos x dx，结果保留常数 C。",
+            "5. 计算 ∫₀¹ x√(1−x²) dx；使用换元法并同步更换上下限。",
+            "6. 计算 ∫₀¹ x e^x dx；使用分部积分，先写明 u、dv、du、v。",
+            "7. 讨论并计算反常积分 ∫₁^∞ x e^(−x) dx；若先判断敛散性，再取极限计算。",
+            "8. 计算 ∫ x² e^x dx；需连续使用两次分部积分，最后保留常数 C。"
+          ],
+          "processRequirement": [
+            "换元积分必须写清新变量、dx 与 du 的关系、新上下限；定积分换元后不必回代原变量。",
+            "分部积分必须先写 u、dv，再写 du、v，最后处理边界项和剩余积分。",
+            "定积分必须保留上下限代入、正负号和最终化简。",
+            "反常积分先写敛散性判断；若取极限，应写成 lim(b→∞) 后再计算。",
+            "所有不定积分最终都要检查常数 C，微分方程要检查初值代入和通解结构。"
+          ]
+        },
+        {
+          "slot": "数学综合组",
+          "subject": "综合题（真题口径3题×10分，共30分）",
+          "minutes": 25,
+          "difficultyMix": "第1题含参数讨论，第2题面积与旋转体体积，第3题级数敛散与求和；基础薄弱时第2题面积部分必做，体积和第3题可作为挑战。",
+          "questions": [
+            "1. 设 f(x)={a+x, x<0；e^(bx), x≥0}。（1）若 f(x) 在 x=0 连续，求 a；（2）当 a=1 时，若 f(x) 在 x=0 可导，求 b，并写出 f′(0)。",
+            "2. 求曲线 y=x² 与 y=√x 所围成图形的面积；若该图形绕 x 轴旋转，求所得旋转体体积。",
+            "3. 判断级数 Σ(n=1→∞) n/2^n 的敛散性；若收敛，求其和。"
+          ],
+          "processRequirement": [
+            "分段函数必须分别计算左右极限、函数值和左右导数，不能只代公式。",
+            "面积题先求交点、判断上下函数关系，再写积分区间；体积题要写清旋转半径和 washer/disk 积分形式。",
+            "级数题先说明所用判别法，求和时写清几何级数或已知幂级数公式的适用条件。"
+          ]
+        }
+      ],
+      "englishTasks": [
+        {
+          "slot": "英语选词填空",
+          "subject": "选词填空（1篇10空；真题口径为10空选词填空）",
+          "minutes": 15,
+          "task": "先给备选词标注词性，再读全文，按空格前后的冠词、名词、动词、形容词和介词搭配选择；完成后把答案放回原文检查语义和语法。",
+          "wordBank": [
+            "A. carefully",
+            "B. before",
+            "C. choose",
+            "D. confidence",
+            "E. tired",
+            "F. problem",
+            "G. review",
+            "H. because",
+            "I. later",
+            "J. strategies",
+            "K. notes",
+            "L. quietly"
+          ],
+          "passage": "Many students feel ___1___ when they face a long list of tasks. The first step is not to do everything at once, but to ___2___ the most important task. Write it down in a short list and finish one item ___3___ moving to the next. When you meet a difficult ___4___, mark it and ask for help instead of spending too long alone. At the end of the day, make a quick ___5___ of what you learned. This helps you remember knowledge ___6___ and makes the next morning easier. A good plan does not mean studying all day; it means using time ___7___ and leaving room for rest. If you keep these ___8___, you will gradually build ___9___ in yourself. Remember that progress is more important than perfect results, ___10___ small steps can lead to big changes.",
+          "review": "重点检查词性是否匹配、固定搭配是否完整、前后逻辑是否连贯；不要只按中文意思选词。",
+          "done": false
+        },
+        {
+          "slot": "英语简短回答",
+          "subject": "简短回答（5题；真题口径为5道简短回答）",
+          "minutes": 20,
+          "task": "根据上面的选词短文回答问题。答案尽量使用完整句子，定位句要能在原文中找到；推理题不能加入原文没有的信息。",
+          "questions": [
+            "1. What should students do first when they face a long list of tasks?",
+            "2. Why should students mark a difficult problem and ask for help?",
+            "3. What should students do at the end of the day?",
+            "4. What does a good plan mean according to the passage?",
+            "5. What does the writer think is more important than perfect results?"
+          ],
+          "answerRequirement": "每题控制在1—2句；注意疑问词、时态、人称和主谓一致。完成后把答案中的动词形式、介词和连接词检查一遍。",
+          "done": false
+        }
+      ],
+      "plannedMinutes": {
+        "math": 100,
+        "english": 35,
+        "review": 15,
+        "total": 150,
+        "note": "建议时长为日常训练安排，不是考试时长；可按当天课程和完成度伸缩，但优先保证计算过程和错题复盘。"
+      },
+      "review": {
+        "math": [
+          "计算题和综合题完成后，检查是否漏写 C、上下限、换元关系、符号、定义域、交点和最终结论。",
+          "错题先写错误类型：公式记错、计算失误、步骤缺失、审题错误或方法选择错误，再独立重做。",
+          "今天重点复盘：分段函数左右极限与可导条件、换元积分上下限、分部积分符号、面积体积的上下函数和旋转半径。"
+        ],
+        "english": [
+          "选词填空先标词性，再按语法位置选择；完成后通读，检查指代、连接词和段落逻辑。",
+          "简短回答必须基于原文，答案句子要完整；遇到推理题，区分“原文直接给出”和“合理推断”。",
+          "今天不安排完整写作；明天轮换阅读、翻译或写作时，再重点检查从句、非谓语、被动语态和固定搭配。"
+        ],
+        "dailyClose": "睡前用5分钟记录：今天完成了哪些题型、卡在哪一步、明天先补什么。未完成任务不自动标记完成。"
+      },
+      "status": "未完成占位；完成状态以用户当天实际反馈为准，不替用户标记完成。",
+      "policyNote": "考试时间、大纲、报名与政策以浙江省教育考试院最新公告、准考证和考点通知为准；本计划为自编训练题，不代表官方真题、押题或考试承诺。"
     }
   },
   "note": "每日任务由学习计划生成后写入；本次校验仅合并本地结构化 seed_data.json 中 2026-12-31 的任务，未写入对话临时题单或个人健康数据。"
