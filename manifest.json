@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appName": "小豆工具集",
   "version": "0.1.0",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "modules": {
     "dailyTasks": {
       "enabled": true,
