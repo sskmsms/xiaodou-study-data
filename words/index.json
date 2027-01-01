@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "counts": {
-    "words": 781,
-    "phrases": 500
+    "words": 782,
+    "phrases": 500,
+    "queryLogs": 1
   },
   "source": "专升本英语单词卡片小程序",
   "fullDataPath": "words/full.json",
   "phraseIndexPath": "english/phrase-cards-index.json",
   "phraseShardPath": "english/phrases-gh/gh-001.json",
-  "note": "完整词库随 App/HTML 内置；增量短语通过 phraseIndexPath 索引与 phraseShardPath 分片发布；本机标记与复习进度仅保存在本地，不写入仓库。"
+  "queryLogPath": "words/query-log.json",
+  "note": "完整词库随 App/HTML 内置；增量短语通过 phraseIndexPath 索引与 phraseShardPath 分片发布；对话查询词先写入 queryLogPath，本机标记与复习进度仅保存在本地，不写入仓库。"
 }
