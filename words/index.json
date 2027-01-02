@@ -1,1 +1,35 @@
-{"schemaVersion":1,"updatedAt":"2027-01-01","counts":{"words":782,"phrases":500,"queryLogs":1,"importedVocabularyIncrementFiles":1,"importedVocabularyAdded":6},"source":"专升本英语单词卡片小程序","fullDataPath":"words/full.json","phraseIndexPath":"english/phrase-cards-index.json","phraseShardPath":"english/phrases-gh/gh-001.json","queryLogPath":"words/query-log.json","importedVocabulary":{"path":"words/imported-vocabulary-20270101.json","kind":"handwritten-vocabulary-import-increment","schemaVersion":1,"importedAt":"2027-01-01T09:32:29Z","added":6,"existing":2,"sha256":"a45d03fb2fd50cad8f69dae985a55440cac06099f76247d253017408efb002c6","localPrettySha256":"0aa7e003c8db7bdf150c4c0d8f3c8b4b2edc9e6d8e83061af65894e07047c2b8","note":"手写红色生词导入增量；远端为紧凑 JSON，sha256 按远端原始字节计算；本地美化排版副本另存 localPrettySha256。contrary(no=522) 已存在并补全释义，professional(no=122) 重复未改；country 经用户更正不导入。该文件是独立导入增量，不是对话 query-log。"},"localBundle":{"bundledWordCount":788,"localVocabCount":788,"bundledPhraseCount":500,"csvDataRows":788,"note":"以下为随 App/HTML 内置与本地 CSV 的计数，不是远端 words/full.json 的记录数。当前远端没有 words/full.json；在未上传全量导出前，不把 counts.words 从 782 改成 788。"},"note":"完整词库随 App/HTML 内置；增量短语通过 phraseIndexPath 索引与 phraseShardPath 分片发布；对话查询词先写入 queryLogPath，本机标记与复习进度仅保存在本地，不写入仓库。"}
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-02",
+  "counts": {
+    "words": 782,
+    "phrases": 500,
+    "queryLogs": 2,
+    "importedVocabularyIncrementFiles": 1,
+    "importedVocabularyAdded": 6
+  },
+  "source": "专升本英语单词卡片小程序",
+  "fullDataPath": "words/full.json",
+  "phraseIndexPath": "english/phrase-cards-index.json",
+  "phraseShardPath": "english/phrases-gh/gh-001.json",
+  "queryLogPath": "words/query-log.json",
+  "importedVocabulary": {
+    "path": "words/imported-vocabulary-20270101.json",
+    "kind": "handwritten-vocabulary-import-increment",
+    "schemaVersion": 1,
+    "importedAt": "2027-01-01T09:32:29Z",
+    "added": 6,
+    "existing": 2,
+    "sha256": "a45d03fb2fd50cad8f69dae985a55440cac06099f76247d253017408efb002c6",
+    "localPrettySha256": "0aa7e003c8db7bdf150c4c0d8f3c8b4b2edc9e6d8e83061af65894e07047c2b8",
+    "note": "手写红色生词导入增量；远端为紧凑 JSON，sha256 按远端原始字节计算；本地美化排版副本另存 localPrettySha256。contrary(no=522) 已存在并补全释义，professional(no=122) 重复未改；country 经用户更正不导入。该文件是独立导入增量，不是对话 query-log。"
+  },
+  "localBundle": {
+    "bundledWordCount": 788,
+    "localVocabCount": 788,
+    "bundledPhraseCount": 500,
+    "csvDataRows": 788,
+    "note": "以下为随 App/HTML 内置与本地 CSV 的计数，不是远端 words/full.json 的记录数。当前远端没有 words/full.json；在未上传全量导出前，不把 counts.words 从 782 改成 788。"
+  },
+  "note": "完整词库随 App/HTML 内置；增量短语通过 phraseIndexPath 索引与 phraseShardPath 分片发布；对话查询词先写入 queryLogPath，本机标记与复习进度仅保存在本地，不写入仓库。"
+}
