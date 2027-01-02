@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "module": "wordQueryLog",
-  "updatedAt": "2027-01-01T08:45:00Z",
-  "count": 1,
+  "updatedAt": "2027-01-02T07:25:33Z",
+  "count": 2,
   "records": [
     {
       "id": "word-query-20270101-consistency",
@@ -12,15 +12,38 @@
       "meanings": [
         "n. 一致性；连贯性",
         "n. 黏稠度；稠度",
-        "n.（统计/计量）一致性；相合性"],
+        "n.（统计/计量）一致性；相合性"
+      ],
       "wordFamily": {
         "adjective": "consistent",
-        "adverb": "consistently"},
+        "adverb": "consistently"
+      },
       "status": "queried",
       "source": "conversation-query",
       "addedToLocalVocab": true,
       "localVocabNo": 782,
       "note": "由用户在对话中查询后自动记录；默认状态为已查询/学习中，未标记为不熟悉。"
+    },
+    {
+      "id": "word-query-20270102-constant",
+      "queriedAt": "2027-01-02T07:25:33Z",
+      "word": "constant",
+      "phonetic": "/ˈkɒnstənt/（英）；/ˈkɑːnstənt/（美）",
+      "meanings": [
+        "adj. 持续的；连续发生的；不断的",
+        "adj. 不变的；恒定的；稳定的",
+        "adj. 始终如一的；忠实的",
+        "n. 常数；常量；恒量"
+      ],
+      "wordFamily": {
+        "adverb": "constantly",
+        "noun": "constancy"
+      },
+      "status": "queried",
+      "source": "conversation-query",
+      "addedToLocalVocab": false,
+      "localVocabNo": 503,
+      "note": "用户在对话中查询；该词已存在于本地高频词表第503条，本次只追加查询台账。默认状态为已查询/学习中，未标记为不熟悉。"
     }
   ]
 }
