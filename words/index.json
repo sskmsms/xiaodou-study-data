@@ -4,7 +4,7 @@
   "counts": {
     "words": 782,
     "phrases": 500,
-    "queryLogs": 2,
+    "queryLogs": 3,
     "importedVocabularyIncrementFiles": 1,
     "importedVocabularyAdded": 6
   },
@@ -28,8 +28,8 @@
     "bundledWordCount": 788,
     "localVocabCount": 788,
     "bundledPhraseCount": 500,
-    "csvDataRows": 788,
-    "note": "以下为随 App/HTML 内置与本地 CSV 的计数，不是远端 words/full.json 的记录数。当前远端没有 words/full.json；在未上传全量导出前，不把 counts.words 从 782 改成 788。"
+    "csvDataRows": 789,
+    "note": "CSV 已追加 vanish 第789条；HTML/APK 内置词数仍为788，待下次构建同步。远端 counts.words 保持782，因为完整词库仍随 App/HTML 内置，未上传 words/full.json；对话查询词通过 queryLogPath 增量同步。"
   },
   "note": "完整词库随 App/HTML 内置；增量短语通过 phraseIndexPath 索引与 phraseShardPath 分片发布；对话查询词先写入 queryLogPath，本机标记与复习进度仅保存在本地，不写入仓库。"
 }
