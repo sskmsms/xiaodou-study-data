@@ -18,7 +18,7 @@
       "enabled": true,
       "path": "words/query-log.json",
       "description": "对话中查询的单词/短语增量记录；默认状态为已查询/学习中，不代表用户已标记不熟悉或已掌握",
-      "updatedAt": "2027-01-02T07:25:33Z"
+      "updatedAt": "2027-01-02T07:26:35Z"
     },
     "importedVocabulary": {
       "enabled": true,
